@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>ALT Project</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+    
+   <body>
+   <header class="header">
+      <a href="#home" class="logo">Carbon 
+      <span> Emission </span></a>
+
+      <nav class="navbar">
+        <a href="index.html" class="active">Home</a>
+        <a href="recc.html">Reccomendation</a>
+      </nav>
+    </header>
+	
+	<div class="container">
+	
+     <h3>Information Form</h3>
+     <form id="myForm">
+	 <div class = "form-group">
+	 	 
+         <label for="input1">New information:</label><br>
+         <input type="text" id="input1"><br><br>
+	</div>
+	
+	<div class="form-group">
+         <label for="input2">Year:</label><br>
+         <input type="number" id="input2" min= "1800" max="2025"> <br><br>
+	</div>
+	<div class= "form-group">
+         <label for="input3">Is the source credible?:</label><br>
+         <input type="checkbox" id="input3"><br><br>
+	</div>
+
+         <button type="submit">Submit</button>  
+     </form>
+
+    
+	 <div id="message"></div><br>
+	 
+	 <h3>New Information</h3>
+    <ul id="dataList"></ul>
+
+	
+	</div> 
+	 
+    
+   
+   <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+   <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+   
+   <script src= "webconfig.js"></script>
+   <script src="app.js"></script>
+ 
+   
+ </body> 
+</html>  

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Invetigation Report</title>
+  <link href="reportstyle.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <nav>
+    <ul>
+        <li><a href="#meeting-the-brief">Meeting the Brief</a></li>
+        <li><a href="#investigation">Investigation</a></li>
+        <li><a href="#plan-and-design">Plan and Design</a></li>
+        <li><a href="#create">Create</a></li>
+        <li><a href="#evaluation">Evaluation</a></li>
+        <li><a href="#references">References</a></li>
+        <li><a href="#word-count">Word Count</a></li>
+    </ul>
+  </nav>
+
+  <section id="meeting-the-brief">
+    <h2>Meeting the Brief</h2>
+    <p>Content goes here...</p>
+  </section>
+
+  <section id="investigation">
+    <h2>Investigation</h2>
+    <h3>Existing interactive information systems</h3>
+    <p>The carbon map is an interactive website where users can explore the carbon emissions of different countries and regions. It provides data and visualization in the form of a map. This allows users to understand the impact of their actions on the environment and harmful effects of climate change.   
+    </p>
+    <p> The website is user friendly and has an interactive interface making it easy for users to navigate and interact with. Users can filter the data by continent,Emissions change, Co2 per person etc.   </p>
+    <p>The Co2 emissions webpage by 'Our World in Data' is another existing interactive system that I took inspiration from in building my website. This webpage has a variety of line charts and maps that are interactive  and analysis carbon emission on Earth in a wide range of conditions while also providing various information about the carbon emissions.</p>
+    <p> Other interactive systems I researched are <a href="https://wptravel.io/most-visited-countries-in-the-world/" style="color: black;">Most visited countries in the world</a> and
+	<a href="https://www.failteireland.ie/Research-Insights/National/Key-Tourism-Facts-2023-National-Summary.aspx" style="color: black;">Tourism in Ireland in 2023</a>
+	both presenting data about tourism in Ireland or around the globe.</p>
+    <h3>Research on Carbon Emission</h3>
+    <p>Carbon emissions are a major contributor to climate change and are 80% of the volume of all greenhouse gas emissions in the EU as of 2021. While some greenhouse gases are released naturally, human activity is a great contribution to the accumulation. And other man-made gases such as fluorinated gases are several thousands times stronger than Co2.</p>
+    <p> As of 2023 China, The United States, India and The EU are the four largest contributors for greenhouse gas emissions. The energy supply sectors followed by domestic transportation see the biggest emissions.</p>
+    <p> Carbon Emission is affecting the Earth in various means, it has lead to loss of biodiversity, higher temperatures, devastating forest fires and decreases in crops yield. Even though consequences vary greatly depending on region it is clear that emission of Co2 and other greenhouse gases is a problem to be tackled today.</p>
+    <p> Various steps have been taken globally to tackle carbon emissions, For example, the Paris Agreement.
+		Governments are also implementing policies like carbon taxes, renewable energy investments, and emission reduction targets. 
+		Fridays for Future are movements and initiatives which promote sustainable practices and are raising awareness, pushing for stronger climate action.</p>
+    
+  </section>
+
+  <section id="plan-and-design">
+    <h2>Plan and Design</h2>
+    <p> <img src ="Plan and Design.png"</p>
+    <h3> Explaining the modules</h3>
+    <ul>
+      <li>  <p> Dataset - Refer to all the tasks that should be carried out at the very beginning in order to prepare a properly formulated dataset which is needed to carry out the project(This strand cover basic requirement 1). </p>
+      <ul>
+        <li> Choose dataset - Out of 3 researched ideas and datasets, I have chosen to use dataset about Carbon Emission. </li>
+        <li>Filter/clean data - use of python to clean the dataset as it contains 120 countries and data over 20 years. I have extracted data I plan on using and have saved in a csv file. </li>
+      </ul></li>
+			<iframe src="Dataset_flowchart(1).html"width="50%" height="600px" style=" border: none;"></iframe><br><br>
+      <li> <p> Graphs - This strand will carry out tasks needed to complete basic requirement 2 and some of advance requirement 1. Break down of how the data is manipulated and implemented to create interactive graphs. </p>
+        <ul>
+          <li> Carry out analytics - Develop algorithms to find min and max values, average and median of values in dataset.</li>
+          <li> Bar chart - Display Carbo Emission across the years 2017, 2018 and 2019 for comparison. Made interactive through click to filter years and zooming in. </li>
+          <li> Pie chart - Displaying the Carbon Emission of each region across the countries from 2009 to 2019 as percentage.<br>
+				           The graph is made interactive by hovering to see details and filter region from the menu.</li>
+          <li> Choropleth map - Display Carbon Emission of 2019,the zooming in and hovering to see details add interactivity. </li>
+        </ul>
+      </li>
+      <li><p> Interactive website - Steps needed to be carried out to complete Basic Requirement 3 and most of AR 2.</p>
+        <ul>
+          <li> Nav(webpages) - Users can use the navigation bar to switch between webpages. 
+          <ul> 
+            <li> Home page - Contain all the interactive graphs and information about Carbon emission. </li>
+            <li> Form - Holds the form which take in 3 different data type inputs, validate, store and display them.</li>
+            <li> Recommendation - Display the recommendations made on the analysis of the data in the dataset. </li>
+          </ul>
+          </li>  
+        </ul> 
+       </li>
+      <li><p> Form - Refers to AR2 and breakdown steps needed to build a the form to satisfy all points in the brief.</p></li>
+	 	  
+		 <iframe src="Form_flowchart.html"width="50%" height="600px" style=" border: none;"></iframe><br><br>
+	     
+	 <li><p> Recommendation - Breakdown steps to meet AR3 of the brief.</p></li>
+	     
+       
+    </ul>
+    
+    <h3> Technologies used</h3>
+    <p> Platforms:<br> 
+      <ol>
+        <li>Thonny - All the codes to clean and store the dataset and the algorithms for the graphs are created using Thonny.</li><br>
+        <li>Replit - The form which takes in user input of the interactive information system was initial developed in replit before being copied into Notepad++.</li><br>
+        <li>Notepad++ - the main system and structure was developed in notepad++.</li>
+		<li>Firebase - Used to set up a database to store the entries into the form.
+      </ol>
+        
+    </p>
+    <p> Python Frameworks:<br>
+      <ol>
+        <li>Pandas - Used for data manipulation and analysis.</li>
+        <li>Csv - For dealing with the csv file and handling the data.</li>
+		<li>Beautiful soup - Writing the recommendations from python into the webpage.</li>
+		<li>Plotly - Used for creating the interactive graphs.</li>
+		
+	 </ol> 
+	</p>
+	<p> Frontend Technologies: <br>
+	  <ol>
+	    <li>HTML/CSS - Used in creating and styling the structure of the webpage.</li>
+		<li>Javascript - In adding validation, saving entries and displaying to the form (AR2).</li> 
+	   </ol>
+	<h3> Flowchart of system</h3>
+	<iframe src="website_flowchart.html"width="50%" height="600px" style=" border: none;"></iframe><br><br>
+       
+    
+  </section>
+
+  <section id="create">
+    <h2>Create</h2>
+	<h3>Progress log</h3>
+		<img src="progress_log(1).PNG" width="95%" style="border:none;"></img>
+		<img src="progress_log(2).PNG" width="95%" style="border:none;"></img>
+		<img src="progress_log(3).PNG" width="95%" style="border:none;"></img>
+		<img src="progress_log(4).PNG" width="95%" style="border:none;"></img>
+		<img src="progress_log(5).PNG" width="95%" style="border:none;"></img>
+		
+	<h3>Algorithm for analytics </h3>
+	<h3>Pseudocode</h3>
+	<h3>Explanation of Code</h3>
+    <p>
+		<ol>
+		<li> Opening and reading CSV file: The code begins by opening my chosen CSV dataset named <i>'Carbon Emission_Dataset'</i> and reading its content using <i>'csv.DictReader'</i>. Which passes each column into a dictionary format. This allows easier access by column name.</li><br><br>
+		<li> Storing data: Two empty lists are initialised - <i>'emissions'</i> to store Carbon emission values and <i>'countries'</i> to store country names.<br>
+			 A for loop iterate through each row of the dataset and extract applicable data and append them into respective lists.</li><br><br>
+		<li> Once all data from the dataset is processed, the algorithm prints the complete emission list for reference. The emissions list is stored in ascending order using the <i>'sort()'</i> method. This is important for calculating statistical measure like mean and median.</li><br><br>
+		<li> The total sum of emissions is computed using <i>'sum()'</i>, and the count of emissions entries is found with <i>'len()'</i>. The mean is calculated by dividing the total emissions by the count of entries. Print out the results.</li><br><br>
+		<li> The median is calculated by checking the length of the sorted emissions list. <br>
+					If the length is odd, the median is the middle value.<br>
+					If the length is even, the median is the average of the two middle values.</li><br><br>
+		<li> Use <i>'min()'</i> and <i>'max()'</i> functions to determine the minimum and maximum values in the list.</li><br><br>
+		<li> <i>'Set'</i> to filter out duplicate data, allowing the counting of unique countries and the countries are printed.</li><br><br>	
+		<li> The total number of unique countries is calculated using <i>'len()'</i> and print out the number at the end.</li>
+		</ol>
+	</p>
+	
+	<h3>Problem encountered</h3>
+	
+	<p> My selected database held data of atleast 100 countries across 20 years. 
+	This was a huge dataset and harder to manipulate and implement in graphs and analytics.
+	Therefore, I wanted to cut down my dataset into a few selected countries and remove any data below the year 2009.
+	This was one of the many problems I encountered while carrying out the project. My initial plan was to use python file handling to write the necessary data into a new csv file.
+	However, after several failed attempts I had to do more extensive research to find a method that will let me pass several conditions when writing to my new file.
+	I overcome the problem of cleaning and filtering my dataset by watching Danny Murray's video and taking some idea of using the <i>pandas</i> library to write my filtered data into a 
+	completely new file and saving it as a csv file. Using this algorithm, I managed to cut down the number of countries to 14 which carry data from 2009 to 2019,
+	which made it much easier to create graphs and carry out mathematical analysis.</p>
+	
+	<h3>Evidence</h3>
+	<img src="failed deleting(1).PNG" width="80%" style="border:solid;"></img><br><br>
+	<img src="failed deleting(2).PNG" width="80%" style="border:solid;"></img><br><br>
+	<img src="failed dataset evi.PNG" width="80%" style="border:solid;"></img><br><br>
+	
+	
+	<h3>Test tables</h3>
+	
+	<p> Filtering dataset</p>
+	<img src="Cleaning data (evi).PNG" style="border:solid;"></img><br><br>
+	<img src="Cleaning data (evi3).PNG" style="border:solid;"></img><br><br>
+	<img src="dataset evi.PNG" style="border:solid;"></img><br>
+	<p> <table>
+		<tr>
+			<th>Testing/Reason</th>
+			<th>Expected outcome</th>
+			<th>Outcome</th>
+			<th>Result</th>
+		</tr>
+		<tr>
+			<td>Writing a selected countries into the new csv file.</td>
+			<td>New dataset named <i>'Carbon_(CO2)_Emissions_by_country_edited'</i>.holding data on Afghanistan.</td>
+			<td>Still holds all data values</td>
+			<td>Failed testing in atleast 2 different codes</td>
+		</tr>	
+		<tr> 
+			<td>Writing a few selected countries into the new csv file.</td>
+			<td>A new dataset named <i>'CarbonEmission_Dataset'</i>. Which hold data on the above selected countries.</td>
+			<td>Syntax error in line 12.Extra<i> ‘|’</i> after the bracket.</td>
+			<td>Failed first 2 attempts. Received expected outcome in third time.</td>
+		</tr>
+		<tr>
+			<td>Testing all the needed countries after fixing previous error.</td>
+			<td>A new dataset named <i>'CarbonEmission_Dataset'</i>. Which hold data on all the selected countries.</td>
+			<td>A type error in line 20.</td>
+			<td>Failed at first attempt to write all selected countries.</td>
+		</tr>
+		<tr>
+			<td>Testing code after adding an extra condition to clean data older than 2009.</td>
+			<td>A new dataset named <i>'CarbonEmission_Dataset'</i>. Which hold data on all the selected countries after the year 2008.</td>
+			<td>Works as expected.</td>
+			<td>Passed testing.</td>
+		</tr>	
+		</table><br><br>
+		
+		<p>Analytics</p> 
+		<img src="lists.PNG" style="border:solid;"></img><br><br>
+		<img src="mean.PNG" style="border:solid;"></img><br><br>
+		<img src="analytics.PNG" style="border:solid;"></img><br>
+		
+		<table>
+		<tr>
+			<th>Testing/Reason</th>
+			<th>Expected outcome</th>
+			<th>Outcome</th>
+			<th>Result</th>
+		</tr>
+		<tr>
+			<td>To confirm the values are correctly appended and sorted.</td>
+			<td>Two lists named <i>‘emission’</i> and <i>‘countries’</i> which carry values from columns <i>‘Kilotons of Co2’</i> and <i>“Country’</i> respectively.</td>
+			<td>Expected outcome.</td>
+			<td>Passed testing.</td>
+		</tr>
+		<tr>
+			<td>Ensuring that the correct values are calculated and displayed.</td>
+			<td>Mean – 1683021.688<br>
+				Median – 572525<br>
+				Minimum value – 35530<br>
+				Maximum value – 10707220 in proper format.</td>
+			<td>Expected outcome, but in float values.</td>
+			<td>Passed testing (in a way).</td>
+		</tr>
+		<tr>
+			<td>Confirm that the calculated number of countries are correct.</td>
+			<td>Total number of countries in the dataset :14</td>
+			<td>Expected outcome.</td>	
+			<td>Passed testing.</td>
+		</tr>
+		</table><br><br>
+		
+		<p>Line chart</p>
+		<img src="linechart(failed).PNG" style="border:solid;"></img><br><br>
+		<img src="lcevi.PNG" style="border:solid;"></img><br><br>
+		
+		<table>
+		<tr>
+			<th>Testing/Reason</th>
+			<th>Expected outcome</th>
+			<th>Outcome</th>
+			<th>Result</th>
+			<th>Error</th>
+		</tr>
+		<tr>
+			<td>Ensure the line chart is properly created using the data from the csv dataset.</td>
+			<td>A line chart with countries as labels, year in x-axis and carbon emission values in y-axis.</td>
+			<td>Figure above.</td>
+			<td>Successful in a way but not as desired.</td>
+			<td>After few failed attempts realised the data is not ideal for a line chart.</td>
+		</tr>
+		</table><br><br>
+		
+		<p>Bar chart</p>
+		<img src="bar chart(matplotlib).PNG" width="80%" style="border:solid;"></img><br><br>
+		<img src="barchart(2019).PNG" width= "80%"; style="border:solid;"></img><br><br>
+		<img src="Plotly bar chart 2019 only.PNG" width="80%" style="border:solid;"img><br><br>
+		<img src="plotly bar chart.PNG" width="80%" style="border:solid;"></img><br><br>
+		
+		<table>
+		<tr>
+			<th>Testing/Reason</th>
+			<th>Expected outcome</th>
+			<th>Outcome</th>
+			<th>Result</th>
+		</tr>
+		<tr>
+			<td>Ensure the corrected lines are selected and appended into lists.</td>
+			<td>Two lists as <i>‘countries’</i> and <i>‘carbonEmission’</i> which hold filtered data when <i>‘Date’</i> is 2019.</td>
+			<td>Expected outcome.</td>
+			<td>Passed testing</td>
+		</tr>
+		<tr>
+			<td>Plotted bar graph</td>
+			<td>A bar graph with countries in x-axis and carbon emission values in y-axis and ability to see details when hovering.</td>
+			<td>Proper bar graph plotted however hovering to see details does not work.<i>(mplcursors)</i></td>
+			<td>Failed testing</td>
+		</tr>
+		<tr>
+			<td>Plotted bar graph using plotly for year 2019.(interactivity)</td>
+			<td>A bar graph with countries in x-axis and carbon emission values in y-axis with interactivity.</td>
+			<td>Expected outcome.</td>
+			<td>Passed testing</td>
+		</tr>
+		<tr>
+			<td>Ensure the corrected lines are selected and appended into lists.</td>
+			<td>Two lists as <i>‘countries’</i> and <i>‘carbonEmission’</i> which hold filtered data when <i>‘Date’</i> is 2017,2018 and 2019.</td>
+			<td>Error in combining the different years.</td>
+			<td>Failed testing</td>
+		</tr>
+		<tr>
+			<td>Ensure the corrected lines are appended into lists.</td>
+			<td>Two lists as <i>‘countries’</i> and <i>‘carbonEmission’</i> which hold filtered data when <i>‘Date’</i> is 2017,2018 and 2019.</td>
+			<td>Expected outcome.</td>
+			<td>Passed testing</td>
+		</tr>
+		<tr>
+			<td>Plotted bar graph using Plotly for year 2019. (interactivity)</td>
+			<td>A bar graph with countries in x-axis and carbon emission values in y-axis with interactivity.</td>
+			<td>Expected outcome.</td>
+			<td>Passed testing</td>
+		</tr>
+		</table><br><br>
+		
+		<p>Pie chart</p>
+		<img src="piechart(countries).PNG" width="80%" style="border:solid;"></img><br><br>
+		<img src="piechart(all).PNG" width="80%" style="border:solid;"></img><br><br>
+		
+		<table>
+		<tr>
+			<th>Testing/Reason</th>
+			<th>Expected outcome</th>
+			<th>Outcome</th>
+			<th>Result</th>
+			<th>Error</th>
+		</tr>
+		<tr>
+			<td>To ensure that the values are properly summed and appended.</td>
+			<td>Values ____ appended into list <i>‘total_emission’</i>.</td>
+			<td>Values in the list - 423364.0, 66622630.0,153413140.0,34915930.0 </td>
+			<td>Passed testing.</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Plotting pie chart.</td>
+			<td>A pie chart with 4 sectors representing each region with interactivity.</td>
+			<td>Expected outcome</td>
+			<td>Passed testing</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>To confirm countries are added into details.</td>
+			<td>The countries of each region along with other values displayed when hovering over sector.</td>
+			<td>Only the countries are displayed when hovered.</td>
+			<td>Failed testing</td>
+			<td>Have to specify in the creation part that numeral info should be displayed as well.<i>(hovertemplate)</i></td>
+		</tr>
+		<tr>
+			<td>To confirm data is displayed when hovering.</td>
+			<td>The countries of each region along with other values displayed when hovering over sector.</td>
+			<td>Expected outcome.</td>
+			<td>Passed testing</td>
+		</tr>
+		</table><br><br>
+		
+		<p>Choropleth map</p>
+		<img src="map(error).PNG" width="80%" style="border:solid;"></img><br><br>
+		<img src="map(noerror).PNG" width="80%" style="border:solid;"></img><br><br>
+		
+		<table>
+		<tr>
+			<th>Testing/Reason</th>
+			<th>Expected outcome</th>
+			<th>Outcome</th>
+			<th>Result</th>
+		</tr>
+		<tr>
+			<td>Creating map</td>
+			<td>A map which displays the emissions of the selected countries in year 2019.</td>
+			<td>Map not created, error in the <i>“locationmode”</i> property.</td>
+			<td>Failed testing</td>
+		</tr>
+		<tr>
+			<td>Plotting the map</td>
+			<td>A map which displays the emissions of the selected countries in year 2019.</td>
+			<td>Expected outcome</td>
+			<td>Passed testing</td>
+		</tr>
+		</table>	
+		
+	</P>
+	
+  </section>
+
+  <section id="evaluation">
+    <h2>Evaluation</h2>
+    <p>The task required selecting a publicly available dataset and creating an interactive information system to display analytics on the chosen Dataset.
+	   There are 3 basic and 3 advance requirements that my final artefact needed to meet.
+    </p>
+	<p>I selected a dataset which carries information about Carbon Emission across different countries over 20 years. 
+	   Using the python library pandas, I extracted and stored selected data into a new CSV file named<i>“CarbonEmission_Dataset”</i>. 
+	   However, I did not clean or replace null values, repeated data. 
+	   In the future, implementing data cleaning techniques such as removing duplicates and filling missing values will improve data accuracy and overall quality of the artefact. 
+	   To meet BR2, I developed a Python algorithm to calculate the mean,median, minimum and maximum values of the <i>“kilotons of Co2”</i> column.
+   	   Additionally,I analysed the number of unique countries in my dataset. 
+	   I then used Ploty to generate a bar chart, pie chart and a choropleth map to visualise trends in carbon emissions, using lists and dictionaries to manage the data efficiently. 
+	   To improve the artefact I would use a broader range of key information from the dataset, not just <i>“Kilotons of Co2”</i> as this would provide deeper insight into global Carbon emissions.
+	</P>
+	<p>Next, I then developed an interactive information system to present information about Carbon Emissions and display my data visualisations, successfully meeting all basic requirements.
+	   By using Plotly graphing library, I was able to add interactive features in my visualisations, allowing users to engage with them.
+       For the development of my form, I used JavaScript for validation and integrated Firebase as a real-time database to store user inputs.
+	   The website retrieves and displays these inputs publicly. 
+	   However, the artifact could be improved by summarising the collected data or displaying only specific aspects of it. 
+	   This would make the information more concise and relevant for users.  
+	</p>
+	<p>Lastly, to meet all set out requirements, I used Python to develop recommendations based on the analysis of my dataset.
+	   This feature provides insights derived from the data, helping users make informed decisions.
+	   Overall, I believe I have met all the requirements, at least to a certain extent, though there is always room for further improvement.
+   </p>
+  </section>
+
+  <section id="references">
+    <h2>References</h2>
+    <p>
+	<ol>
+	<li><a href="https://mplcursors.readthedocs.io/en/stable/" >Antony Lee,mplcursors – Interactive data selection cursors for Matplotlib,2016</a>,[Date accessed: 15th January 2025].</li><br> 
+	<li><a href="https://www.youtube.com/watch?v=zpxZav-zl58">Danny Murray.(2024,December 12). Coursework-2025 BR1[Video file].Youtube.</a>,[Date accessed: 13th December 2024].</li><br>
+	<li><a href="https://www.youtube.com/watch?v=jt0d2z7nBHc">Danny Murray.(2024,December 12). Coursework-2025 BR2[Video file].Youtube.</a>,[Date accessed: 17th December 2024].</li><br>
+	<li><a href="https://www.carbonmap.org/#Emissions">The Carbon Map</a>,[Date accessed: 10th December 2024].</li><br> 
+	<li><a href="https://www.curriculumonline.ie/senior-cycle/senior-cycle-subjects/computer-science/support-material-for-teaching-and-learning/2-alt-resources/csinp-alt/tutorials-for-firebase/"> Curriculum online, 2025 </a>,[Date accessed: 25th February 2025].</li><br>  
+	<li><a href="https://www.europarl.europa.eu/topics/en/article/20180703STO07123/climate-change-in-europe-facts-and-figures#:~:text=The%20EU%20was%20the%20world%27s,%2C%20Italy%2C%20Poland%20and%20Spain">European Parliment,Climate change in Europe: facts and figures,last updated 2014</a>,[Date accessed: 10th December 2024].</li><br>
+	<li><a href="https://firebase.google.com/docs/web/setup">Firebase,Add Firebase to your JavaScript project,2025</a>,[Date accessed: 25th February 2025].</li><br>  
+	<li><a href="https://www.youtube.com/watch?v=YDxgfSS8WZw">Flourish Field,HTML Tutorial: How to Build Beautiful form with HTML and CSS (Part 2) [Video file].Youtube.<a/>,[Date accessed: 13th February 2025].</li><br>  
+	<li><a href="https://www.geeksforgeeks.org/choropleth-maps-using-plotly-in-python/">Geeksforgeeks,Choropleth Maps using Plotly in Python,2021</a>,[Date accessed: 4th March 2025].</li><br>  
+	<li><a href="https://www.geeksforgeeks.org/how-to-write-to-an-html-file-in-python/">Geeksforgeeks,How to write to an HTML file in Python ?,2021</a>,[Date accessed: 11th March 2025].</li><br>  
+	<li><a href="https://www.geeksforgeeks.org/line-chart-using-plotly-in-python/">Geeksforgeeks,Line Chart using Plotly in Python,2021</a>,[Date accessed: 10th January 2025].</li><br>  
+	<li><a href="https://www.geeksforgeeks.org/python-pandas-dataframe-isin/">Geeksforgeeks,Python | Pandas DataFrame.isin(),2023</a>,[Date accessed: 14th January 2025].</li><br>  
+	<li><a href="https://www.geeksforgeeks.org/python-read-csv-columns-into-list/">Geeksforgeeks,Python – Read CSV Columns Into List,2021</a>,[Date accessed: 11th December 2024]. </li><br> 
+	<li><a href="https://python-graph-gallery.com/520-interactive-barplot-with-plotly/">Graph gallery,Interactive barplot with plotly</a>,[Date accessed: 21th January 2025].</li><br> 
+	<li><a href="https://ourworldindata.org/co2-emissions">Hannah Ritchie and Max Roser,CO₂ emissions,Our World in Data,2020</a>,[Date accessed: 10th December 2024].</li><br> 
+	<li><a href="https://www.youtube.com/watch?v=UqHILyzcULE&list=PL5hbmzC59ZkaDaYpjcEFLSpdxV-iK4Gha">How to Web Dev,(2024,February 23).Build a Complete Responsive Personal Portfolio Website using HTML CSS Javascript [Video file].Youtube.</a>,[Date accessed: 5th February 2025].</li><br> 
+	<li><a href="https://matplotlib.org/stable/users/explain/figure/interactive.html">John Hunter, Darren Dale, Eric Firing, Michael Droettboom and the Matplotlib development team; 2012–2025 The Matplotlib development team,Interactive figures,2012</a>,[Date accessed: 15th January 2025].</li><br> 
+	<li><a href="https://www.kaggle.com/datasets">Kaggle</a>,[Date accessed: 7th December 2024].</li><br> 
+	<li><a href="https://www.analyticsvidhya.com/blog/2023/12/top-real-time-databases-to-use/">K.C. Sabreena Basheer,Top 10 Real-Time Databases to Use in 2025,2024</a>,[Date accessed: 14th February 2025].</li><br>   
+	<li><a href="https://www.atlassian.com/data/charts/essential-chart-types-for-data-visualization">Mike Yi, Mary Sapountzis,Essential chart types for data visualization,2024</a>,[Date accessed: 10th January 2025].</li><br> 
+	<li><a href="https://plotly.com/python/choropleth-maps/">Plotly graphing libraries,Choropleth Maps in Python,2025</a>,[Date accessed: 4th March 2025].</li><br> 
+	<li><a href="https://plotly.com/python/map-configuration/">Plotly graphing library,Map Configuration and Styling on Geo Maps in Python,2025</a>,[Date accessed: 4th March 2025].</li><br> 
+	<li><a href="https://plotly.com/python/pie-charts/">Plotly graphing library,Pie Charts in Python</a>,[Date accessed: 25th January 2025].</li><br> 
+	<li><a href="https://plotly.com/python-api-reference/generated/plotly.graph_objects.Bar.html">Plotly graphing libraries,plotly.graph_objects.Bar</a>,[Date accessed: 21th January 2025].</li><br>  
+	<li><a href="https://plotly.com/python/plot-data-from-csv/">Plotly, Plot CSV Data in Python</a>,[Date accessed: 10th January 2025].</li><br> 
+	<li><a href="https://www.datacamp.com/tutorial/python-bar-plot">Samuel Shaibu,Python Bar Plot: Master Basic and More Advanced Techniques,2024</a>,[Date accessed: 15th January 2025].</li><br>  
+	<li><a href="https://saturncloud.io/blog/how-to-select-specific-csv-columns-using-python-and-pandas/">Saturn Cloud, How to Select Specific CSV Columns Using Python and Pandas, 2023</a>,[Date accessed: 11th December 2024].</li><br>  
+	<li><a href="https://www.youtube.com/watch?v=aEj0Wu33hJM&list=PL5hbmzC59ZkaDaYpjcEFLSpdxV-iK4Gha&index=2">Six Minutes. Smarter.(2021,September 26).Use JavaScript to Get Value from a Textbox and Display on the Page  [Video file].Youtube.</a>,[Date accessed: 13th February 2025].</li><br> 
+	<li><a href="https://stackoverflow.com/questions/59057881/how-to-customize-hover-template-on-with-what-information-to-show">Stack overflow,How to customize hover-template on with what information to show,2023</a>,[Date accessed: 29th January 2025].</li><br> 
+	<li><a href="https://stackoverflow.com/questions/59932245/plotly-how-to-use-for-loop-or-list-for-name-attribute-in-bar-charts">Stack overflow,Plotly: How to use for loop or list for name attribute in bar charts?,2020</a>,[Date accessed: 22th January 2025].</li><br>   
+	<li><a href="https://www.tutorialspoint.com/how-to-write-to-an-html-file-in-python#:~:text=By%20using%20the%20open(),an%20HTML%20file%20in%20Python">Tutorials point, How to write to an HTML file in Python?</a>,[Date accessed: 11th March 2025].</li><br>  
+	<li><a href="https://brightdata.com/blog/how-tos/beautiful-soup-web-scraping">Vivek Kumar Singh,BeautifulSoup Web Scraping Guide</a>,[Date accessed: 11th March 2025].</li><br>  
+	<li><a href="https://www.youtube.com/watch?v=In0nB0ABaUk&list=PL5hbmzC59ZkaDaYpjcEFLSpdxV-iK4Gha&index=5">Web Dev Simplified. (2019,June 18). JavaScript Form Validation [Video file].Youtube.</a>,[Date accessed: 13th February 2025].</li><br>  
+	<li><a href="https://www.w3schools.com/colors/colors_groups.asp">W3 schools,HTML Color Groups</a>,[Date accessed: 7th January 2025].</li><br>  
+	<li><a href="https://www.studytonight.com/python-howtos/how-to-read-csv-to-list-in-python">yuktijain,How To Read CSV to List in Python,2021</a>,[Date accessed:14th December 2024].</li><br>  
+	
+	
+  </ol>
+  </p>
+  </section>
+
+  <section id="word-count">
+    <h2>Word Count</h2>
+    <p>Content goes here...</p>
+  </section>
+
+  <footer>
+    <p>© 2024 Project Template</p>
+  </footer>
+
+ 
+   <script src="script.js"></script>
+</body>
+
+</html>
