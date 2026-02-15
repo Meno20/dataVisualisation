@@ -1,0 +1,155 @@
+Country,Region,Date,Kilotons of Co2,Metric Tons Per Capita
+Australia,Oceania,2009.0,395290.0,18.22
+Australia,Oceania,2017.0,389160.0,15.82
+Australia,Oceania,2010.0,387540.0,17.59
+Australia,Oceania,2018.0,387070.0,15.5
+Australia,Oceania,2012.0,386970.0,17.02
+Australia,Oceania,2019.0,386530.0,15.25
+Australia,Oceania,2011.0,386380.0,17.3
+Australia,Oceania,2016.0,384990.0,15.91
+Australia,Oceania,2013.0,380280.0,16.44
+Australia,Oceania,2015.0,377800.0,15.86
+Australia,Oceania,2014.0,371630.0,15.83
+Canada,Americas,2019.0,580210.0,15.43
+Canada,Americas,2018.0,580090.0,15.65
+Canada,Americas,2017.0,568080.0,15.54
+Canada,Americas,2014.0,561680.0,15.85
+Canada,Americas,2015.0,558700.0,15.65
+Canada,Americas,2016.0,556830.0,15.42
+Canada,Americas,2013.0,555660.0,15.84
+Canada,Americas,2011.0,549290.0,16.0
+Canada,Americas,2012.0,546210.0,15.73
+Canada,Americas,2010.0,537010.0,15.79
+Canada,Americas,2009.0,521320.0,15.5
+China,Asia,2019.0,10707220.0,7.61
+China,Asia,2018.0,10502930.0,7.49
+China,Asia,2017.0,10096010.0,7.23
+China,Asia,2014.0,10006670.0,7.29
+China,Asia,2013.0,9984570.0,7.32
+China,Asia,2016.0,9874660.0,7.12
+China,Asia,2015.0,9861100.0,7.15
+China,Asia,2012.0,9541870.0,7.05
+China,Asia,2011.0,9282550.0,6.9
+China,Asia,2010.0,8474920.0,6.34
+China,Asia,2009.0,7719070.0,5.8
+Germany,Europe,2013.0,776150.0,9.62
+Germany,Europe,2010.0,773070.0,9.45
+Germany,Europe,2012.0,760130.0,9.45
+Germany,Europe,2016.0,747150.0,9.07
+Germany,Europe,2011.0,746480.0,9.3
+Germany,Europe,2015.0,742310.0,9.09
+Germany,Europe,2014.0,736010.0,9.09
+Germany,Europe,2009.0,734810.0,8.97
+Germany,Europe,2017.0,732200.0,8.86
+Germany,Europe,2018.0,707700.0,8.54
+Germany,Europe,2019.0,657400.0,7.91
+India,Asia,2019.0,2456300.0,1.78
+India,Asia,2018.0,2451930.0,1.79
+India,Asia,2017.0,2320410.0,1.71
+India,Asia,2016.0,2195250.0,1.64
+India,Asia,2015.0,2158020.0,1.63
+India,Asia,2014.0,2147110.0,1.64
+India,Asia,2013.0,1972430.0,1.53
+India,Asia,2012.0,1909440.0,1.5
+India,Asia,2011.0,1756740.0,1.4
+India,Asia,2010.0,1659980.0,1.34
+India,Asia,2009.0,1564880.0,1.28
+Indonesia,Asia,2019.0,619840.0,2.3
+Indonesia,Asia,2018.0,576990.0,2.16
+Indonesia,Asia,2017.0,517320.0,1.96
+Indonesia,Asia,2015.0,488550.0,1.89
+Indonesia,Asia,2014.0,483910.0,1.89
+Indonesia,Asia,2016.0,482510.0,1.84
+Indonesia,Asia,2012.0,481510.0,1.92
+Indonesia,Asia,2011.0,475310.0,1.92
+Indonesia,Asia,2013.0,447940.0,1.77
+Indonesia,Asia,2010.0,415520.0,1.7
+Indonesia,Asia,2009.0,391080.0,1.62
+Iran,Asia,2018.0,637430.0,7.45
+Iran,Asia,2019.0,630010.0,7.28
+Iran,Asia,2017.0,626420.0,7.41
+Iran,Asia,2016.0,607210.0,7.29
+Iran,Asia,2014.0,605350.0,7.57
+Iran,Asia,2015.0,599180.0,7.33
+Iran,Asia,2013.0,583700.0,7.44
+Iran,Asia,2012.0,559120.0,7.23
+Iran,Asia,2011.0,552050.0,7.23
+Iran,Asia,2009.0,542290.0,7.3
+Iran,Asia,2010.0,541170.0,7.18
+Ireland,Europe,2009.0,40560.0,8.94
+Ireland,Europe,2010.0,40190.0,8.81
+Ireland,Europe,2016.0,38820.0,8.16
+Ireland,Europe,2017.0,37780.0,7.86
+Ireland,Europe,2018.0,37660.0,7.74
+Ireland,Europe,2012.0,37130.0,8.07
+Ireland,Europe,2015.0,37060.0,7.88
+Ireland,Europe,2011.0,36680.0,8.01
+Ireland,Europe,2019.0,35750.0,7.25
+Ireland,Europe,2013.0,35710.0,7.72
+Ireland,Europe,2014.0,35530.0,7.63
+Italy,Europe,2010.0,405270.0,6.84
+Italy,Europe,2009.0,397060.0,6.72
+Italy,Europe,2011.0,396690.0,6.68
+Italy,Europe,2012.0,376750.0,6.33
+Italy,Europe,2013.0,346460.0,5.75
+Italy,Europe,2015.0,337860.0,5.56
+Italy,Europe,2016.0,333340.0,5.5
+Italy,Europe,2017.0,329190.0,5.44
+Italy,Europe,2014.0,327500.0,5.39
+Italy,Europe,2018.0,324880.0,5.38
+Italy,Europe,2019.0,317240.0,5.31
+Japan,Asia,2013.0,1262780.0,9.91
+Japan,Asia,2012.0,1253610.0,9.82
+Japan,Asia,2014.0,1217120.0,9.56
+Japan,Asia,2011.0,1213520.0,9.49
+Japan,Asia,2015.0,1179440.0,9.28
+Japan,Asia,2016.0,1167790.0,9.19
+Japan,Asia,2010.0,1156480.0,9.03
+Japan,Asia,2017.0,1155230.0,9.1
+Japan,Asia,2018.0,1116150.0,8.8
+Japan,Asia,2009.0,1100980.0,8.6
+Japan,Asia,2019.0,1081570.0,8.54
+Mexico,Americas,2012.0,486450.0,4.2
+Mexico,Americas,2011.0,478400.0,4.19
+Mexico,Americas,2013.0,475740.0,4.06
+Mexico,Americas,2016.0,473310.0,3.89
+Mexico,Americas,2015.0,471630.0,3.93
+Mexico,Americas,2017.0,471580.0,3.84
+Mexico,Americas,2010.0,462870.0,4.11
+Mexico,Americas,2014.0,462240.0,3.89
+Mexico,Americas,2018.0,452570.0,3.65
+Mexico,Americas,2019.0,449270.0,3.59
+Mexico,Americas,2009.0,448370.0,4.04
+Russia,Europe,2019.0,1703590.0,11.8
+Russia,Europe,2011.0,1699090.0,11.89
+Russia,Europe,2012.0,1675760.0,11.7
+Russia,Europe,2018.0,1661000.0,11.5
+Russia,Europe,2013.0,1632680.0,11.38
+Russia,Europe,2010.0,1617830.0,11.33
+Russia,Europe,2014.0,1611960.0,11.21
+Russia,Europe,2017.0,1594550.0,11.04
+Russia,Europe,2015.0,1592560.0,11.05
+Russia,Europe,2016.0,1571520.0,10.89
+Russia,Europe,2009.0,1546670.0,10.83
+United Kingdom,Europe,2010.0,482440.0,7.69
+United Kingdom,Europe,2012.0,467780.0,7.34
+United Kingdom,Europe,2009.0,466490.0,7.49
+United Kingdom,Europe,2013.0,453760.0,7.08
+United Kingdom,Europe,2011.0,445590.0,7.04
+United Kingdom,Europe,2014.0,415600.0,6.43
+United Kingdom,Europe,2015.0,401080.0,6.16
+United Kingdom,Europe,2016.0,380810.0,5.8
+United Kingdom,Europe,2017.0,367000.0,5.56
+United Kingdom,Europe,2018.0,360730.0,5.43
+United Kingdom,Europe,2019.0,348920.0,5.22
+United States,Americas,2010.0,5392110.0,17.43
+United States,Americas,2011.0,5173600.0,16.6
+United States,Americas,2009.0,5156430.0,16.81
+United States,Americas,2014.0,5107210.0,16.04
+United States,Americas,2013.0,5092100.0,16.11
+United States,Americas,2015.0,4990710.0,15.56
+United States,Americas,2018.0,4975310.0,15.22
+United States,Americas,2012.0,4956060.0,15.79
+United States,Americas,2016.0,4894500.0,15.15
+United States,Americas,2017.0,4819370.0,14.82
+United States,Americas,2019.0,4817720.0,14.67
